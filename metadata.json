@@ -1,0 +1,6 @@
+{
+  "name": "СеллерТекст",
+  "description": "Генератор карточек товаров для Wildberries, Ozon и Авито по фото и заметкам.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
